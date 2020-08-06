@@ -1,3 +1,35 @@
+The only parts of a warzone config that should be changed manually are `classes`, `settings`, `team-settings`, and `teams`.
+
+## classes
+List of enabled classes. If empty, this defaults to the classes specified in the main WarPlus config.
+
+## settings
+The overall settings for a warzone.
+- `block-heads: <true|false>`: If `true`, players are given wool blocks as helmets, corresponding to their team color.
+- `can-break-blocks: <true|false>` (boolean): If `true`, players can break blocks.
+- `class-cmd: <command to run>`: The command to run when changing classes (shifting in spawn)
+- `death-messages: <true|false>`: If `true`, death messages will be broadcast to warzone players.
+- `enabled: <true|false>`: If `true`, the warzone can be joined.
+- `max-health: <number>`: The number of half-hearts that players will spawn with.
+- `min-teams: <number>`: The minimum number of teams with enough players for the warzone to start.
+- `item-drops: <true|false>`: If `true`, players can drop items.
+- `monument-heal: <number>`: The number of half-hearts that players will gain when near a monument.
+- `monument-heal-chance: <number>`: A number between 0 and 1 inclusive. This determines the probability of getting a heal when moving around a monument.
+- `remove-entities-on-reset: <true|false>`: If `true`, all entities within a warzone will be removed upon resetting.
+- `reset-on-empty: <true|false>`: If `true`, the warzone will reset when all players leave it.
+
+## team-settings
+The default settings for all teams. Each of these settings can be specified per-team under the `teams` section.
+- `default-class: <class name>`: The default class players will be equipped with upon joining.
+- `econ-reward: <number>`: The base amount of money players will receive upon winning a warzone (if Economy is enabled). The full formula is `max(0.0, base + (base * (numPlayers - 2) / (sqrt(maxPlayers) * 2)))`.
+- `lives: <number>`: The number of lives the team has.
+- `hunger: <true|false>`: If `true`, players will experience hunger.
+- `max-players: <number>`: The maximum number of players that can participate on this team.
+- `max-score: <number>`: The score required for a team to win.
+- `min-players: <number>`: The minimum number of players required for a team to become "active".
+- `place-blocks: <true|false>`: If `true`, players can place blocks in the warzone.
+- `spawn-style: <invisible|flat|small|large>`: Defines the type of spawn that this team will use.
+
 A complete Warzone config file may look like this:
 ```yaml
 info:
