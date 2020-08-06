@@ -1,0 +1,1 @@
+Classes can be configured in `classes.yml`. Classes can be created through classchests (`/wp classchest set <class name>`) or by specifying the items manually.
