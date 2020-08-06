@@ -15,10 +15,10 @@ classes:
       1:
         type: arrow
         amount: 64
-      leggings:
-        type: leather_leggings
-        name: Jorts
-        color: 00FFFF
+    leggings:
+      type: leather_leggings
+      name: Jorts
+      color: 00FFFF
   ranger:
     items:
       0:
