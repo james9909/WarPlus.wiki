@@ -2,18 +2,18 @@
 
 ## global
 Global WarPlus settings that don't involve warzones.
-`prefix: <some prefix>`: The prefix to use for WarPlus messages. Supports color codes.
-`restore-player-location: <true|false>`: If `true`, teleport the player back to the location where they originally joined the warzone from. Otherwise, they will teleport to the current world's spawn.
+- `prefix: <some prefix>`: The prefix to use for WarPlus messages. Supports color codes.
+- `restore-player-location: <true|false>`: If `true`, teleport the player back to the location where they originally joined the warzone from. Otherwise, they will teleport to the current world's spawn.
 
 ### database
 Database config. Currently only supports MySQL and SQLite.
-`enabled: <true|false>`: Whether or not to use a database.
-`dialect: <mysql|sqlite>`: The type of database to use.
-`server: <ip address or hostname>`: The IP address or hostname of the server that the database is running on.
-`port: <number>`: The port that the database is exposed through.
-`database-name: <name>`: The name of the database to use.
-`username: <username>`: The username to authenticate as. Only required for MySQL.
-`password: <password>`: The password to use when authenticating. Only required for MySQL.
+- `enabled: <true|false>`: Whether or not to use a database.
+- `dialect: <mysql|sqlite>`: The type of database to use.
+- `server: <ip address or hostname>`: The IP address or hostname of the server that the database is running on.
+- `port: <number>`: The port that the database is exposed through.
+- `database-name: <name>`: The name of the database to use.
+- `username: <username>`: The username to authenticate as. Only required for MySQL.
+- `password: <password>`: The password to use when authenticating. Only required for MySQL.
 
 The default WarPlus config file:
 ```yaml
