@@ -1,3 +1,4 @@
+The config settings for a specific warzone can be found in `warzone-<warzone name>.yml`.
 The only parts of a warzone config that should be changed manually are `classes`, `settings`, `team-settings`, and `teams`.
 
 ## classes
