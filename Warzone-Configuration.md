@@ -2,7 +2,7 @@ The config settings for a specific warzone can be found in `warzone-<warzone nam
 The only parts of a warzone config that should be changed manually are `classes`, `settings`, `team-settings`, and `teams`.
 
 ## classes
-List of enabled classes. If empty, this defaults to the classes specified in the main WarPlus config.
+List of enabled classes. If empty, this defaults to all classes defined in `classes.yml`.
 
 ## settings
 The overall settings for a warzone.
