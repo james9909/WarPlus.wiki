@@ -1,0 +1,47 @@
+A complete Warzone config file may look like this:
+```yaml
+info:
+  world: flat
+  p1: flat:0.0,0.0,0.0
+  p2: flat:100.0,100.0,100.0
+classes:
+- class1
+- class2
+settings:
+  enabled: true
+  min-teams: 1
+team-settings:
+  lives: 20
+  min-players: 1
+  max-players: 20
+teams:
+  navy:
+    settings:
+      lives: 30
+      spawn-style: small
+    spawns:
+    - flat:50.0,50.0,50.0,0.0,0.0
+    classes:
+    - class3
+    - class4
+  red:
+    settings:
+      lives: 5
+      spawn-style: large
+    spawns:
+    - flat:25.0,25.0,25.0,0.0,0.0
+objectives:
+  flags:
+    locations:
+    - origin: flat:60.0,50.0,40.0,0.0,0.0
+      team: navy
+    - origin: flat:40.0,50.0,60.0,0.0,0.0
+      team: navy
+  monuments:
+    locations:
+    - name: Monument1
+      origin: flat:10.0,11.0,12.0,0.0,0.0
+portals:
+  Portal1:
+    origin: flat:0.0,0.0,0.0,0.0,0.0
+```
