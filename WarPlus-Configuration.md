@@ -7,7 +7,7 @@ List of class names to default to. If empty/non-existent, default to *all* class
 Global WarPlus settings that don't involve warzones.
 - `prefix: <some prefix>`: The prefix to use for WarPlus messages. Supports color codes.
 - `restore-player-location: <true|false>`: If `true`, teleport the player back to the location where they originally joined the warzone from. Otherwise, they will teleport to the current world's spawn.
-- `allowed-commands: <list of strings>`: List of commands that may be executed.
+- `allowed-commands: <list of strings>`: List of commands that may be executed. This supports base commands such as `/wp`, `/ma`, etc.
 
 ### database
 Database config. Currently only supports MySQL and SQLite.
