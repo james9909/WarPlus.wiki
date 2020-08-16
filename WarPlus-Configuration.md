@@ -1,5 +1,8 @@
 `config.yml` defines all global configuration settings. Most of these may be overridden in individual warzone config files.
 
+## classes
+List of class names to default to. If empty/non-existent, default to *all* classes as defined in `classes.yml`.
+
 ## global
 Global WarPlus settings that don't involve warzones.
 - `prefix: <some prefix>`: The prefix to use for WarPlus messages. Supports color codes.
