@@ -18,6 +18,7 @@ The overall settings for a warzone.
 - `monument-heal-chance: <number>`: A number between 0 and 1 inclusive. This determines the probability of getting a heal when moving around a monument.
 - `remove-entities-on-reset: <true|false>`: If `true`, all entities within a warzone will be removed upon resetting.
 - `reset-on-empty: <true|false>`: If `true`, the warzone will reset when all players leave it.
+- `capture-point-time: <number>`: Interval in seconds for awarding points to the controller of a capture point.
 
 ## team-settings
 The default settings for all teams. Each of these settings can be specified per-team under the `teams` section.
