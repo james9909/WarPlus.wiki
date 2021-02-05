@@ -16,9 +16,13 @@ The overall settings for a warzone.
 - `item-drops: <true|false>`: If `true`, players can drop items.
 - `monument-heal: <number>`: The number of half-hearts that players will gain when near a monument.
 - `monument-heal-chance: <number>`: A number between 0 and 1 inclusive. This determines the probability of getting a heal when moving around a monument.
+- `monument-heal-radius: <number>`: The radius (in blocks) for a monument to heal.
+- `monument-heal-cooldown: <number>`: Maximum interval in seconds between successive player heals.
+- `monument-timer-interval: <number>`: The number of ticks that each monument should check for heals.
 - `remove-entities-on-reset: <true|false>`: If `true`, all entities within a warzone will be removed upon resetting.
 - `reset-on-empty: <true|false>`: If `true`, the warzone will reset when all players leave it.
 - `capture-point-time: <number>`: Interval in seconds for awarding points to the controller of a capture point.
+- `spawn-protection-radius: <number>`: The radius (in blocks) for spawn protection.
 
 ## team-settings
 The default settings for all teams. Each of these settings can be specified per-team under the `teams` section.
