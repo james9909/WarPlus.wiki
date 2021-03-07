@@ -21,7 +21,8 @@ The overall settings for a warzone.
 - `monument-timer-interval: <number>`: The number of ticks that each monument should check for heals.
 - `remove-entities-on-reset: <true|false>`: If `true`, all entities within a warzone will be removed upon resetting.
 - `reset-on-empty: <true|false>`: If `true`, the warzone will reset when all players leave it.
-- `capture-point-time: <number>`: Interval in seconds for awarding points to the controller of a capture point.
+- `capture-point-time: <number>`: Number of checks that must pass before awarding points to the controller of a capture point. Tied closely with `capture-point-timer-interval`.
+- `capture-point-timer-interval: <number>`: Number of ticks between checks for capture point changes.
 - `spawn-protection-radius: <number>`: The radius (in blocks) for spawn protection.
 - `glow-flag-thieves: <true|false>`: If `true`, give flag thieves the `GLOWING` potion effect.
 - `record-stats: <true|false>`: If `true`, record stats when a warzone completes.
