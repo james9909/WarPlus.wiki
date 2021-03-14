@@ -40,6 +40,9 @@ The default settings for all teams. Each of these settings can be specified per-
 - `place-blocks: <true|false>`: If `true`, players can place blocks in the warzone.
 - `spawn-style: <invisible|flat|small|large>`: Defines the type of spawn that this team will use.
 
+## monuments
+- `effects`: A comma-separated list of potion effects in the format `<name>:<level>:<duration>` where `duration` is in ticks. If not specified, `duration` will be set to 20. Example: `regeneration:1:160,resistance:2:160`.
+
 A complete Warzone config file may look like this:
 ```yaml
 info:
@@ -83,7 +86,7 @@ objectives:
     locations:
     - name: Monument1
       origin: flat:10.0,11.0,12.0,0.0,0.0
-      effects: regeneration:1:160
+      effects: regeneration:1:160,resistance:2:160
 portals:
   Portal1:
     origin: flat:0.0,0.0,0.0,0.0,0.0
