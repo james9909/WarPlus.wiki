@@ -15,7 +15,7 @@ The overall settings for a warzone.
 - `min-teams: <number>`: The minimum number of teams with enough players for the warzone to start.
 - `item-drops: <true|false>`: If `true`, players can drop items.
 - `monument-effect-radius: <number>`: The radius (in blocks) that the monument grants effects to.
-- `monument-timer-interval: <number>`: The number of ticks that each monument should check for heals.
+- `monument-timer-interval: <number>`: The number of ticks that each monument should check for granting buffs.
 - `remove-entities-on-reset: <true|false>`: If `true`, all entities within a warzone will be removed upon resetting.
 - `reset-on-empty: <true|false>`: If `true`, the warzone will reset when all players leave it.
 - `capture-point-time: <number>`: Number of checks that must pass before awarding points to the controller of a capture point. Tied closely with `capture-point-timer-interval`.
