@@ -1,5 +1,5 @@
 The config settings for a specific warzone can be found in `warzone-<warzone name>.yml`.
-The only parts of a warzone config that should be changed manually are `classes`, `settings`, `team-settings`, and `teams`.
+The only parts of a warzone config that should be changed manually are `classes`, `settings`, `team-settings`,  `teams`, and the `effects` setting for monuments.
 
 ## classes
 List of enabled classes. If empty, this defaults to all classes defined in `classes.yml`.
@@ -25,6 +25,7 @@ The overall settings for a warzone.
 - `capture-point-timer-interval: <number>`: Number of ticks between checks for capture point changes.
 - `spawn-protection-radius: <number>`: The radius (in blocks) for spawn protection.
 - `glow-flag-thieves: <true|false>`: If `true`, give flag thieves the `GLOWING` potion effect.
+- `glow-bomb-carriers: <true|false>`: If `true`, give bomb carriers the `GLOWING` potion effect.
 - `record-stats: <true|false>`: If `true`, record stats when a warzone completes.
 
 ## team-settings
@@ -82,6 +83,7 @@ objectives:
     locations:
     - name: Monument1
       origin: flat:10.0,11.0,12.0,0.0,0.0
+      effects: regeneration:1:160
 portals:
   Portal1:
     origin: flat:0.0,0.0,0.0,0.0,0.0
