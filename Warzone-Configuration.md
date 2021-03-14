@@ -14,10 +14,7 @@ The overall settings for a warzone.
 - `max-health: <number>`: The number of half-hearts that players will spawn with.
 - `min-teams: <number>`: The minimum number of teams with enough players for the warzone to start.
 - `item-drops: <true|false>`: If `true`, players can drop items.
-- `monument-heal: <number>`: The number of half-hearts that players will gain when near a monument.
-- `monument-heal-chance: <number>`: A number between 0 and 1 inclusive. This determines the probability of getting a heal when moving around a monument.
-- `monument-heal-radius: <number>`: The radius (in blocks) for a monument to heal.
-- `monument-heal-cooldown: <number>`: Maximum interval in seconds between successive player heals.
+- `monument-effect-radius: <number>`: The radius (in blocks) that the monument grants effects to.
 - `monument-timer-interval: <number>`: The number of ticks that each monument should check for heals.
 - `remove-entities-on-reset: <true|false>`: If `true`, all entities within a warzone will be removed upon resetting.
 - `reset-on-empty: <true|false>`: If `true`, the warzone will reset when all players leave it.
@@ -39,6 +36,7 @@ The default settings for all teams. Each of these settings can be specified per-
 - `min-players: <number>`: The minimum number of players required for a team to become "active".
 - `place-blocks: <true|false>`: If `true`, players can place blocks in the warzone.
 - `spawn-style: <invisible|flat|small|large>`: Defines the type of spawn that this team will use.
+- `min-players-for-mvp: <number>`: The minimum number of players required for a team to receive MVP rewards.
 
 ## monuments
 - `effects`: A comma-separated list of potion effects in the format `<name>:<level>:<duration>` where `duration` is in ticks. If not specified, `duration` will be set to 20. Example: `regeneration:1:160,resistance:2:160`.
